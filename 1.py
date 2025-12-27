@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 from datetime import datetime, timedelta
 import pytz
-
 # 设置页面配置
 st.set_page_config(page_title="校园课程表智能提醒工具", page_icon="📚", layout="wide")
 
